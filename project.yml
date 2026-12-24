@@ -1,0 +1,21 @@
+name: Jarvis
+options:
+  bundleIdPrefix: com.cristian
+targets:
+  Jarvis:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [Sources]
+    settings:
+      SWIFT_VERSION: "5.0"
+      TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Jarvis
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        NSAppleMusicUsageDescription: Jarvis controleaza muzica.
+        NSMicrophoneUsageDescription: Jarvis asculta comenzile tale.
+        NSSpeechRecognitionUsageDescription: Jarvis transforma vocea in text.
